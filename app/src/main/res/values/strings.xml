@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">UbiCar</string>
+
+    <string name="add_vehicle_desc">Añadir Vehículo</string>
+    <string name="add_vehicle_title">Añadir Nuevo Vehículo</string>
+    <string name="vehicle_name_label">Nombre del vehículo</string>
+    <string name="vehicle_plate_label">Matrícula</string>
+    <string name="select_bluetooth_device_title">Seleccionar Dispositivo Bluetooth</string>
+    <string name="no_paired_devices_found">No se encontraron dispositivos Bluetooth emparejados.</string>
+    <string name="bluetooth_disabled_message">Bluetooth está desactivado. Por favor, actívalo e inténtalo de nuevo.</string>
+    <string name="bluetooth_permission_denied_message">Los permisos de Bluetooth son necesarios para esta función.</string>
+    <string name="bluetooth_error_fetching_devices">Error al obtener la lista de dispositivos Bluetooth.</string>
+    <string name="bluetooth_device_not_compatible">Este dispositivo no es compatible con Bluetooth.</string>
+    <string name="unknown_bluetooth_device">Dispositivo Desconocido</string>
+    <string name="error_updating_vehicle_bt">Error al actualizar el dispositivo Bluetooth del vehículo.</string>
+
+    <string name="add_button">Añadir</string>
+    <string name="cancel_button">Cancelar</string>
+    <string name="delete_button">Eliminar</string>
+    <string name="action_back">Volver</string>
+
+    <string name="delete_vehicles_title">Eliminar Vehículos</string>
+    <string name="delete_multiple_confirmation">¿Estás seguro de que quieres eliminar %1$d vehículo(s)?</string>
+    <string name="close_selection_mode_desc">Salir del modo selección</string>
+    <string name="delete_selected_desc">Eliminar seleccionados</string>
+
+    <string name="bottom_nav_vehicles">Vehículos</string>
+    <string name="bottom_nav_notifications">Notificaciones</string>
+    <string name="bottom_nav_settings">Ajustes</string>
+
+    <string name="notifications_screen_title">Notificaciones</string>
+    <string name="action_clear_all_notifications">Limpiar Todas</string>
+    <string name="notifications_empty_state">No tienes notificaciones.</string>
+    <string name="notification_mark_as_read">Marcar como leída</string>
+    <string name="notification_mark_as_unread">Marcar como no leída</string>
+    <string name="notification_delete">Eliminar notificación</string>
+    <string name="confirm_clear_all_notifications_title">Confirmar Limpieza</string>
+    <string name="confirm_clear_all_notifications_message">¿Estás seguro de que quieres eliminar todas las notificaciones? Esta acción no se puede deshacer.</string>
+    <string name="notification_location_message_format">Nueva ubicación: Lat %1$s, Lng %2$s</string>
+    <string name="notification_title_location_updated_with_plate">Ubic. %1$s (%2$s) Actualizada</string>
+    <string name="error_loading_notifications_prefix">Error cargando notificaciones: </string>
+
+    <string name="settings_screen_title">Ajustes</string>
+    <string name="settings_section_security">Seguridad</string>
+    <string name="setting_enable_biometric_auth">Activar acceso biométrico</string>
+    <string name="settings_section_notifications">Notificaciones</string>
+    <string name="setting_enable_save_notifications">Guardar notificaciones de ubicación</string>
+
+    <string name="toast_location_updated_notified">Ubicación actualizada y notificada.</string>
+    <string name="toast_location_updated">Ubicación actualizada correctamente.</string>
+    <string name="toast_location_not_changed">La ubicación del vehículo no ha cambiado.</string>
+    <string name="toast_location_update_error">Error al actualizar la ubicación del vehículo.</string>
+    <string name="error_generic">Ha ocurrido un error.</string>
+    <string name="error_loading_vehicles">Error al cargar la lista de vehículos.</string>
+    <string name="error_vehicle_not_found">Vehículo no encontrado.</string>
+    <string name="waiting_for_vehicle_details">Esperando detalles del vehículo&#8230;</string>
+    <string name="text_loading_placeholder">Cargando…</string>
+    <string name="text_empty_placeholder_short">---</string>
+    <string name="no_vehicles_added_message">No hay vehículos añadidos.</string>
+    <string name="error_unknown_default">desconocido</string>
+
+    <string name="error_add_vehicle_name_blank">El nombre no puede estar vacío.</string>
+    <string name="error_add_vehicle_plate_blank">La matrícula no puede estar vacía.</string>
+    <string name="error_add_vehicle_plate_invalid_format">Formato de matrícula inválido para el país %1$s.</string>
+    <string name="error_add_vehicle_plate_invalid_format_generic">El formato de la matrícula no es válido.</string>
+    <string name="error_add_vehicle_plate_normalization">No se pudo normalizar la matrícula al formato canónico.</string>
+    <string name="error_matricula_already_exists_default">Esta matrícula ya está en uso.</string>
+    <string name="error_matricula_already_exists">La matrícula \'%1$s\' ya está registrada.</string>
+    <string name="error_matricula_already_exists_constraint">La matrícula \'%1$s\' ya existe (conflicto de base de datos).</string>
+    <string name="error_vehicle_data_invalid">Los datos del vehículo proporcionados son inválidos.</string>
+    <string name="error_database_constraint_general">Error al guardar: la matrícula podría ya existir o hay un conflicto de datos.</string>
+    <string name="error_creating_vehicle_generic">No se pudo crear el vehículo: %1$s</string>
+    <string name="error_invalid_vehicle_id_generic">ID de vehículo no válido</string>
+    <string name="error_invalid_vehicle_id_toast">Error: ID de vehículo no válido.</string>
+    <string name="error_unknown_loading_vehicle_details">Error desconocido al cargar el vehículo</string>
+    <string name="error_vehicle_with_id_not_found">Vehículo con ID %1$d no encontrado</string>
+    <string name="error_update_location_invalid_id">No se puede actualizar ubicación: ID de vehículo no válido.</string>
+    <string name="error_get_vehicle_data_for_notification">Error al obtener datos del vehículo para notificar.</string>
+    <string name="error_loading_details_param">Error al cargar detalles: %1$s</string>
+
+    <string name="default_vehicle_name">Vehículo</string>
+    <string name="action_get_directions">Cómo llegar</string>
+    <string name="action_update_location">Actualizar ubicación</string>
+    <string name="navigate_to_location_desc">Navegar a esta ubicación histórica</string>
+    <string name="unknown_date">Fecha desconocida</string>
+    <string name="Maps_not_installed">La aplicación Google Maps no está instalada.</string>
+    <string name="vehicle_location_not_available">La ubicación del vehículo no está disponible.</string>
+    <string name="location_permission_denied">Permisos de ubicación denegados. No se puede actualizar la posición.</string>
+    <string name="error_fetching_location">No se pudo obtener la ubicación actual.</string>
+    <string name="location_permission_denied_permanently_toast">Permiso de ubicación denegado. Debes habilitarlo manualmente en los Ajustes.</string>
+    <string name="center_on_vehicle_fab_desc">Centrar en vehículo y mostrar información</string>
+    <string name="vehicle_location_not_available_or_map_not_ready">Ubicación del vehículo no disponible o mapa no listo</string>
+    <string name="error_invalid_historical_location_data">Datos de ubicación histórica no válidos.</string>
+
+    <string name="media_tab_photos">Fotos</string>
+    <string name="media_tab_videos">Vídeos</string>
+    <string name="media_tab_audios">Audios</string>
+    <string name="media_add_photo_desc">Añadir Foto</string>
+    <string name="media_add_video_desc">Añadir Vídeo</string>
+    <string name="media_add_audio_desc">Añadir Audio</string>
+    <string name="media_content_placeholder">Contenido para %1$s (Implementación Pendiente)</string>
+    <string name="no_photo_selected_feedback">No se seleccionó ninguna foto.</string>
+    <string name="photo_saved_successfully_feedback">Foto guardada correctamente</string>
+    <string name="no_photos_available">No hay fotos añadidas para este vehículo.</string>
+    <string name="vehicle_photo_content_desc">Foto del vehículo %1$d</string>
+    <string name="fullscreen_photo_desc">Foto del vehículo a pantalla completa</string>
+    <string name="close_fullscreen_photo_desc">Cerrar vista de foto a pantalla completa</string>
+    <string name="delete_photo_dialog_title">Eliminar Foto</string>
+    <string name="delete_photo_error">Error al eliminar la foto.</string>
+    <plurals name="delete_photos_success">
+        <item quantity="one">%1$d foto eliminada correctamente.</item>
+        <item quantity="other">%1$d fotos eliminadas correctamente.</item>
+    </plurals>
+    <string name="delete_photos_partial_success">%1$d de %2$d fotos eliminadas. Algunas podrían haber fallado.</string>
+    <string name="delete_selected_photos_dialog_message">¿Estás seguro de que quieres eliminar las %1$d fotos seleccionadas? Esta acción no se puede deshacer.</string>
+    <plurals name="photo_selection_mode_title">
+        <item quantity="one">%1$d foto seleccionada</item>
+        <item quantity="other">%1$d fotos seleccionadas</item>
+    </plurals>
+    <string name="close_photo_selection_mode_desc">Cerrar modo selección de fotos</string>
+    <string name="delete_selected_photos_desc">Eliminar fotos seleccionadas</string>
+    <string name="camera_permission_denied_feedback">Permiso de cámara denegado. No se puede tomar foto.</string>
+    <string name="take_photo_option">Tomar Foto</string>
+    <string name="choose_from_gallery_option">Elegir de Galería</string>
+    <string name="add_image_title">Añadir imagen</string>
+    <string name="error_add_photo_invalid_id">No se puede añadir foto: ID de vehículo no válido.</string>
+    <string name="error_camera_temp_file_not_found">Error: No se encontró el archivo temporal para la foto de la cámara.</string>
+    <string name="error_getting_camera_photo">Error al obtener la foto de la cámara.</string>
+    <string name="error_saving_gallery_photo">Error al guardar la foto de la galería.</string>
+    <string name="error_loading_photos_param">Error al cargar las fotos: %1$s</string>
+    <string name="error_processing_photo_param">Error al procesar la foto: %1$s</string>
+    <string name="error_preparing_camera_param">Error al preparar la cámara: %1$s</string>
+
+    <string name="biometric_auth_title">Autenticación Requerida</string>
+    <string name="biometric_auth_subtitle">Desbloquea para acceder a UbiCar</string>
+    <string name="biometric_auth_waiting">Esperando autenticación&#8230;</string>
+    <string name="biometric_auth_failed_or_unavailable">Autenticación fallida o no disponible.</string>
+    <string name="biometric_auth_retry_button">Reintentar Autenticación</string>
+    <string name="biometric_auth_exit_button">Salir de la Aplicación</string>
+    <string name="biometric_error_unavailable_skipping">Autenticación biométrica o por credencial no disponible en este momento. Accediendo directamente.</string>
+    <string name="biometric_auth_cancelled_or_failed">Autenticación cancelada o fallida.</string>
+    <string name="biometric_auth_succeeded">¡Autenticación exitosa!</string>
+    <string name="biometric_auth_failed_unrecognized">Autenticación fallida.</string>
+    <string name="biometric_auth_title_details">Desbloquear Detalles</string>
+    <string name="biometric_auth_subtitle_details">Confirma tu identidad para ver los detalles</string>
+    <string name="biometric_auth_not_available_details">Biometría no configurada o no disponible. No se pueden mostrar los detalles de forma segura.</string>
+    <string name="biometric_auth_failed_details_exit">Autenticación fallida. Cerrando detalles.</string>
+    <string name="auth_denied_details_view_message">Acceso denegado.</string>
+    <string name="auth_session_expired_closing">Sesión expirada. Cerrando pantalla.</string>
+
+    <string name="auto_loading_vehicles">Cargando vehículos…</string>
+    <string name="auto_app_name_title">UbiCar</string>
+    <string name="auto_vehicle_list_title">Mis Vehículos</string>
+    <string name="auto_no_vehicles_available">No hay vehículos disponibles</string>
+
+    <string name="info_matricula_format">España: 1234BCD (sin espacios/guiones)</string>
+    <string name="shortcut_vehicle_short_label">%1$s</string>
+    <string name="shortcut_vehicle_long_label">Actualizar ubicación de %1$s</string>
+    <string name="share_vehicle_location_subject">Ubicación de %1$s</string>
+    <string name="share_vehicle_location_message">Aquí está la ubicación de %1$s:\n%2$s</string>
+    <string name="share_location_via">Compartir ubicación vía…</string>
+    <string name="action_share_location_desc">Compartir ubicación del vehículo</string>
+    <string name="cannot_share_location_no_data">No se puede compartir la ubicación, faltan datos del vehículo.</string>
+    <string name="fab_label_share">Compartir</string>
+    <string name="fab_label_update_location">Actualizar</string>
+    <string name="fab_label_get_directions">Ir</string>
+    <string name="fab_label_center_vehicle">Centrar</string>
+    <string name="fab_label_close_menu">Cerrar</string>
+    <string name="fab_label_vehicle_actions">Acciones</string>
+
+    <plurals name="selection_mode_title">
+        <item quantity="one">%1$d seleccionado</item>
+        <item quantity="other">%1$d seleccionados</item>
+    </plurals>
+
+    <string name="photo_selected_desc">Foto seleccionada</string>
+
+    <string name="error_loading_photos_log_prefix">Error cargando fotos del vehículo</string>
+
+    <string name="previous_photo_desc">Foto anterior</string>
+    <string name="next_photo_desc">Foto siguiente</string>
+
+    <string name="confirm_delete_single_notification_title">Confirmar Eliminación</string>
+    <string name="confirm_delete_single_notification_message">¿Estás seguro de que quieres eliminar esta notificación?</string>
+
+    <plurals name="delete_selected_photos_dialog_message">
+        <item quantity="one">¿Estás seguro de que quieres eliminar la foto seleccionada? Esta acción no se puede deshacer.</item>
+        <item quantity="other">¿Estás seguro de que quieres eliminar las %1$d fotos seleccionadas? Esta acción no se puede deshacer.</item>
+    </plurals>
+</resources>
